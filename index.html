@@ -1,307 +1,197 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio Aura | Design de Interiores</title>
-  <meta name="description" content="Studio Aura - Landing page para estúdio de interiores de alto padrão com vídeo ambiente, portfólio curado e contato direto via WhatsApp." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/css/style.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Aura | Arquitetura e Interiores</title>
+  <meta
+    name="description"
+    content="Studio Aura: arquitetura e interiores de alto padrão com assinatura autoral, precisão técnica e luxo discreto."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <div class="page-shell">
-    <header class="topbar" id="topbar">
-      <div class="topbar-inner">
-        <a class="brand" href="#hero">STUDIO AURA</a>
-        <nav class="main-nav" id="main-nav">
-          <a href="#processo">Processo</a>
-          <a href="#portfolio">Portfólio</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#contato">Contato</a>
-        </nav>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobile-menu">
-        <a href="#processo">Processo</a>
-        <a href="#portfolio">Portfólio</a>
-        <a href="#sobre">Sobre</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="topo">
+    <div class="container nav-wrap">
+      <a class="brand" href="#topo">Studio Aura</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <a href="#processo">Nosso Processo</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#essencia">A Essência</a>
         <a href="#contato">Contato</a>
-      </div>
-    </header>
+      </nav>
+      <a class="btn btn-outline btn-header" href="#contato">Consulta Privada</a>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero" id="hero">
-        <video class="hero-video" autoplay muted loop playsinline>
-          <source src="src/assets/interior-dark-video.mp4" type="video/mp4" />
+  <main>
+    <section class="hero">
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="src/assets/projeto-banheiro.png"
+      >
+        <source src="src/assets/interior-dark-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-vignette"></div>
+      <div class="container hero-content">
+        <p class="label">Arquitetura de Alto Padrão em São Paulo</p>
+        <h1>Aura: A arte do luxo discreto</h1>
+        <p>
+          Design de interiores e arquitetura de alto padrão para residências e ambientes corporativos.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contato">Agendar Consulta</a>
+          <a class="btn btn-outline" href="#projetos">Explorar Projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="build-sequence-section">
+      <div class="build-sequence-pin" id="build-sequence-pin">
+        <video
+          id="build-sequence-video"
+          class="build-sequence-video"
+          muted
+          playsinline
+          preload="auto"
+          poster="src/assets/projeto-banheiro.png"
+        >
+          <source src="src/assets/video-camadas.mp4" type="video/mp4">
         </video>
-        <div class="hero-overlay"></div>
-        <div class="hero-copy container">
-          <div class="hero-copy__intro">Design de Interiores de Alto Padrão</div>
-          <h1>Studio Aura</h1>
-          <p>Uma experiência imersiva para residências e espaços de bem-estar, onde cada detalhe é pensado como se fosse uma peça de arte.</p>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#contato">Agendar Consulta</a>
-            <a class="button button--ghost" href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20um%20projeto%20de%20interiores." target="_blank" rel="noreferrer">WhatsApp</a>
-          </div>
+        <div class="build-sequence-overlay" aria-hidden="true">
+          <article class="build-step step-left" data-build-step="start">
+            <p class="label">01 / Conceito</p>
+            <h3>Leitura arquitetônica e direção de atmosfera.</h3>
+          </article>
+          <article class="build-step step-right" data-build-step="middle">
+            <p class="label">02 / Desenvolvimento</p>
+            <h3>Materiais, volumetria e precisão técnica em camadas.</h3>
+          </article>
+          <article class="build-step step-left" data-build-step="end">
+            <p class="label">03 / Entrega</p>
+            <h3>Acabamento refinado e experiência final do espaço.</h3>
+          </article>
         </div>
-      </section>
-
-      <!-- Build Sequence Section -->
-      <section class="section build-sequence" id="build-sequence" aria-labelledby="build-title">
-        <div class="build-sequence__viewport">
-          <video class="build-sequence__video" id="buildVideo" muted playsinline preload="auto">
-            <source src="src/assets/video-camadas.mp4" type="video/mp4" />
-          </video>
-
-          <div class="build-sequence__content">
-            <div class="build-block build-block--left" data-position="start">
-              <div class="build-block__inner">
-                <span class="build-block__label">Fase 1</span>
-                <h3>Consultoria Profunda</h3>
-                <p>O primeiro passo é compreender o espaço, a luz, e as necessidades do cliente com precisão.</p>
-              </div>
-            </div>
-
-            <div class="build-block build-block--right" data-position="middle">
-              <div class="build-block__inner">
-                <span class="build-block__label">Fase 2</span>
-                <h3>Conceito e Direção</h3>
-                <p>Transformamos insights em uma narrativa visual coerente, matéria e paleta definida.</p>
-              </div>
-            </div>
-
-            <div class="build-block build-block--left" data-position="end">
-              <div class="build-block__inner">
-                <span class="build-block__label">Fase 3</span>
-                <h3>Execução e Entrega</h3>
-                <p>Cada detalhe é supervisionado para garantir que a visão se torne uma realidade tangível.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--wide" id="processo">
-        <div class="section-grid container">
-          <div class="section-header">
-            <span class="eyebrow">Nosso Processo</span>
-            <h2>Uma narrativa progressiva, sem ruídos.</h2>
-            <p>Do primeiro briefing à entrega final, cada fase é desenhada para garantir coesão, conforto e requinte.</p>
-          </div>
-
-          <div class="cards-grid">
-            <article class="process-card">
-              <span class="process-number">01</span>
-              <h3>Consultoria</h3>
-              <p>Analisamos o contexto do projeto, os hábitos do cliente e as necessidades espaciais com muito critério.</p>
-            </article>
-            <article class="process-card">
-              <span class="process-number">02</span>
-              <h3>Conceito</h3>
-              <p>Desenvolvemos uma direção estética com materiais, paleta e escala que garantem uma atmosfera única.</p>
-            </article>
-            <article class="process-card">
-              <span class="process-number">03</span>
-              <h3>Execução</h3>
-              <p>Supervisionamos a entrega final com precisão, garantindo que cada acabamento respeite o projeto.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--media" aria-labelledby="media-title">
-        <div class="container media-panel">
-          <div class="media-copy">
-            <span class="eyebrow">Processo em movimento</span>
-            <h2 id="media-title">Transição fluida entre inspiração e realidade.</h2>
-            <p>Um vídeo que revela a arquitetura das camadas, a paleta e a atmosfera de cada espaço projetado pelo Studio Aura.</p>
-            <a class="button button--outline" href="#contato">Solicitar apresentação</a>
-          </div>
-          <div class="media-frame">
-            <video controls muted src="src/assets/video-camadas.mp4"></video>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--dark" id="portfolio">
-        <div class="container">
-          <div class="section-header section-header--light">
-            <span class="eyebrow">Portfólio</span>
-            <h2>Projetos residenciais e ambientes sensoriais.</h2>
-            <p>Uma seleção de sete projetos apresentados como um conjunto de espaços em diálogo.</p>
-          </div>
-          <div class="portfolio-grid">
-            <article class="portfolio-card portfolio-card--large">
-              <img src="src/assets/projeto-sala.png" alt="Sala de estar de alto padrão" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Residência Jardim</span>
-                <strong>Ambiente de convivência</strong>
-              </div>
-            </article>
-            <article class="portfolio-card">
-              <img src="src/assets/projeto-banheiro.png" alt="Banheiro sofisticado com acabamento em mármore" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Suíte Aura</span>
-                <strong>Banheiro principal</strong>
-              </div>
-            </article>
-            <article class="portfolio-card">
-              <img src="src/assets/projeto-cozinha.png" alt="Cozinha contemporânea com ilha central" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Apartamento Pinheiros</span>
-                <strong>Cozinha gourmet</strong>
-              </div>
-            </article>
-            <article class="portfolio-card portfolio-card--tall">
-              <img src="src/assets/projeto-quarto.png" alt="Quarto de alto padrão com cabeceira estofada" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Residência Ícaro</span>
-                <strong>Suíte de descanso</strong>
-              </div>
-            </article>
-            <article class="portfolio-card">
-              <img src="src/assets/projeto-sala-2.png" alt="Sala de jantar com iluminação cenográfica" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Loft Paulista</span>
-                <strong>Sala multifuncional</strong>
-              </div>
-            </article>
-            <article class="portfolio-card portfolio-card--wide">
-              <img src="src/assets/projeto-biblioteca.png" alt="Biblioteca residencial com móveis sob medida" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Estúdio Aura</span>
-                <strong>Biblioteca privativa</strong>
-              </div>
-            </article>
-            <article class="portfolio-card portfolio-card--wide portfolio-card--small">
-              <img src="src/assets/projeto-terracota.png" alt="Sala acolhedora com tons terrosos" loading="lazy" />
-              <div class="portfolio-copy">
-                <span>Casa Terracota</span>
-                <strong>Ambiente convidativo</strong>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--wide section--about" id="sobre">
-        <div class="about-grid container">
-          <div class="about-media">
-            <div class="about-frame">
-              <img src="src/assets/projeto-biblioteca.png" alt="Marina Vasconcelos - Diretora criativa do Studio Aura" loading="lazy" />
-            </div>
-          </div>
-          <div class="about-copy">
-            <span class="eyebrow">Marina Vasconcelos</span>
-            <h2>Diretora criativa do Studio Aura</h2>
-            <p>Com mais de uma década de projetos residenciais e corporativos, Marina constrói espaços que valorizam a luz, o material e a sensação de quietude.</p>
-            <p>Seu trabalho parte de um olhar ritualístico, equilibrando funcionalidade com texturas, proporções e seleções de peças que revelam um design intencional.</p>
-            <div class="about-stats">
-              <div>
-                <strong>150+</strong>
-                <span>Propostas entregues</span>
-              </div>
-              <div>
-                <strong>12</strong>
-                <span>Anos de estúdio</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--dark" id="depoimentos">
-        <div class="container">
-          <div class="section-header section-header--light">
-            <span class="eyebrow">Experiências Aura</span>
-            <h2>Depoimentos de clientes que confiaram na direção do estúdio.</h2>
-          </div>
-          <div class="testimonial-grid">
-            <article class="testimonial-card">
-              <p>"O Studio Aura transformou cada ambiente em uma extensão silenciosa da nossa rotina. A entrega foi precisa, elegante e absolutamente pessoal."</p>
-              <strong>Luiza F. — Residência Itaim</strong>
-            </article>
-            <article class="testimonial-card">
-              <p>"A atenção aos detalhes e o acabamento impecável fizeram da nossa casa um projeto que atravessa gerações."</p>
-              <strong>Ricardo S. — Cobertura Brooklin</strong>
-            </article>
-            <article class="testimonial-card">
-              <p>"A equipe traduziu nossa busca por um lar acolhedor sem abrir mão da modernidade e do clima sofisticado."</p>
-              <strong>Ana Beatriz — Apartamento Pinheiros</strong>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--wide section--contact" id="contato">
-        <div class="container contact-grid">
-          <div class="contact-info">
-            <span class="eyebrow">Vamos criar algo extraordinário?</span>
-            <h2>Comente seu projeto e receba uma proposta inicial personalizada.</h2>
-            <p>Atendemos projetos no Brasil inteiro com foco em residências, wellness e espaços fragmentados.</p>
-            <div class="contact-details">
-              <div>
-                <strong>Escritório</strong>
-                <span>São Paulo, SP</span>
-              </div>
-              <div>
-                <strong>WhatsApp</strong>
-                <a href="https://wa.me/5511998765432?text=Olá%20Studio%20Aura%2C%20quero%20um%20orçamento%20de%20interiores." target="_blank" rel="noreferrer">+55 (11) 99876-5432</a>
-              </div>
-              <div>
-                <strong>Email</strong>
-                <a href="mailto:contato@studioaura.com.br">contato@studioaura.com.br</a>
-              </div>
-            </div>
-          </div>
-
-          <form class="contact-form" id="contact-form" novalidate>
-            <div class="form-group">
-              <label for="nome">Nome completo</label>
-              <input type="text" id="nome" name="nome" placeholder="Marina Vasconcelos" required />
-              <p class="field-error" id="error-nome"></p>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="contato@studioaura.com.br" required />
-              <p class="field-error" id="error-email"></p>
-            </div>
-            <div class="form-group">
-              <label for="mensagem">Mensagem</label>
-              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte sobre o seu projeto e o estilo desejado." required></textarea>
-              <p class="field-error" id="error-mensagem"></p>
-            </div>
-            <button class="button button--primary button--wide" type="submit" id="submit-button">Enviar mensagem</button>
-            <p class="form-status" id="form-status"></p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <span>Studio Aura</span>
-        <nav class="footer-nav">
-          <a href="#hero">Início</a>
-          <a href="#processo">Processo</a>
-          <a href="#portfolio">Portfólio</a>
-          <a href="#contato">Contato</a>
-        </nav>
       </div>
-      <p class="copyright">© 2026 Studio Aura. Todos os direitos reservados.</p>
-    </footer>
-  </div>
-  <script src="src/js/script.js" defer></script>
-</body>
+    </section>
 
+    <section id="projetos" class="section portfolio">
+      <div class="container">
+        <div class="section-head center">
+          <p class="label">Projetos Selecionados</p>
+          <h2>Galeria curada de interiores.</h2>
+        </div>
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+      </div>
+    </section>
+
+    <section id="essencia" class="section essence">
+      <div class="container essence-grid">
+        <div class="essence-media reveal">
+          <img src="src/assets/projeto-banheiro.png" alt="Retrato editorial em ambiente escuro">
+        </div>
+        <div class="essence-content">
+          <p class="label">A Essência do Studio Aura</p>
+          <h2>Design guiado por silêncio visual, escala e precisão.</h2>
+          <p>
+            Marina Vasconcelos lidera o Studio Aura com uma filosofia focada
+            em rigor técnico e atmosfera. Os projetos valorizam materiais nobres,
+            proporção arquitetônica e uma estética atemporal.
+          </p>
+          <ul>
+            <li>15 anos de atuação em interiores premium</li>
+            <li>Projetos residenciais e corporativos em São Paulo</li>
+            <li>Direção criativa com acompanhamento integral</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head center">
+          <p class="label">Depoimentos</p>
+          <h2>Confiança construída em cada entrega.</h2>
+        </div>
+        <div class="testimonial-slider" id="testimonial-slider">
+          <blockquote class="testimonial active">
+            "A equipe entregou um apartamento sofisticado e funcional, com execução impecável."
+            <cite>— Helena Diniz, Jardins</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            "O Studio Aura traduziu exatamente o que queríamos: elegância sem excessos."
+            <cite>— Rafael Teixeira, Vila Nova Conceição</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            "Do conceito à finalização, o processo foi técnico, claro e extremamente refinado."
+            <cite>— Isabel Marcondes, Itaim Bibi</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="label">Entre em Contato</p>
+          <h2>Vamos projetar o seu próximo espaço.</h2>
+          <p>Atendimentos sob agendamento em São Paulo.</p>
+          <a class="btn btn-outline" href="https://wa.me/5511999999999" target="_blank" rel="noreferrer">
+            Iniciar conversa no WhatsApp
+          </a>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>
+            Nome
+            <input type="text" name="name" required>
+            <small class="error-message"></small>
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" required>
+            <small class="error-message"></small>
+          </label>
+          <label>
+            Mensagem
+            <textarea name="message" rows="4" required></textarea>
+            <small class="error-message"></small>
+          </label>
+          <button class="btn btn-gold" type="submit">Enviar Mensagem</button>
+          <p class="form-feedback" id="form-feedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Studio Aura</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">LinkedIn</a>
+      </div>
+      <p>© 2026 Studio Aura. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>
